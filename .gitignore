@@ -1,0 +1,15 @@
+# Local dependencies and test results
+node_modules/
+coverage/
+playwright-report/
+test-results/
+*.log
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
