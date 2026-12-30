@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<!--
+  Abdul Hayee Kamboh | Portfolio
+  Ctrl+F mein EDIT likhein aur F3 se aglay section par jayein.
+  Wording ke liye tags ke darmiyan ka text badlein. Naya paragraph is tarah likhein.
+  <p>Apni nayi detail yahan likhein.</p>
+-->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#060606">
+  <!-- EDIT PAGE TITLE | Browser tab and short description -->
+  <title>Abdul Hayee Kamboh | AI Undergraduate at FAST-NUCES Karachi</title>
+  <meta name="description" content="Abdul Hayee Kamboh studies Artificial Intelligence at FAST-NUCES Karachi. Explore his Rubik’s Cube project in C and Raylib and his team’s ACM Coder’s Cup 2026 results.">
+  <link rel="icon" href="assets/ah.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="js/motion.js"></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/cube.js" defer></script>
+</head>
+<body>
+
+<a class="skip" href="#background">Skip to education</a>
+
+<!-- EDIT MENU | Navigation labels -->
+<header class="topbar">
+  <div class="wrap topnav">
+    <a class="mark" href="#home" aria-label="Abdul Hayee Kamboh home"><img src="assets/ah.svg" alt="AH" width="62" height="38"></a>
+    <nav aria-label="Main" id="nav">
+      <a href="#home" aria-current="location">Home</a>
+      <a href="#background">Education</a>
+      <a href="#achievement">Achievement</a>
+      <a href="#project">Project</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="head-controls">
+      <a class="cv" href="Abdul-Hayee-Resume.pdf" download="Abdul-Hayee-Kamboh-Resume.pdf"><svg class="ico"><use href="#doc"/></svg>Résumé</a>
+      <button class="menu" aria-expanded="false" aria-label="Open menu" aria-controls="nav"><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+<main>
+
+  <!-- EDIT HOME | Your introduction and name -->
+  <section id="home" class="hero" aria-labelledby="identity">
+    <div class="wrap cover">
+      <div class="intro">
+        <p class="eyebrow"><svg class="ico" aria-hidden="true"><use href="#neural-network"/></svg>AI Undergraduate &amp; Developer</p>
+        <h1 id="identity">Abdul Hayee <span>Kamboh</span></h1>
+        <div class="hero-actions" role="group" aria-label="Profiles and portfolio">
+          <a class="btn primary profile-link" href="https://www.linkedin.com/in/abdul-hayee-kamboh-091287419/" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+              <path fill-rule="evenodd" d="M2.6 1h18.8A1.6 1.6 0 0 1 23 2.6v18.8a1.6 1.6 0 0 1-1.6 1.6H2.6A1.6 1.6 0 0 1 1 21.4V2.6A1.6 1.6 0 0 1 2.6 1Zm3.49 3a1.91 1.91 0 1 0 0 3.82 1.91 1.91 0 0 0 0-3.82ZM4.44 9.25v10.6h3.3V9.25Zm5.41 0v10.6h3.3v-5.24c0-1.39.26-2.74 1.98-2.74 1.7 0 1.72 1.58 1.72 2.83v5.15h3.3v-5.81c0-2.86-.62-5.05-3.96-5.05a3.48 3.48 0 0 0-3.15 1.73h-.05V9.25Z"/>
+            </svg>
+            LinkedIn<span class="sr"> (opens in a new tab)</span>
+          </a>
+          <a class="btn primary profile-link" href="https://github.com/abdulhayee-kamboh" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+              <path d="M12 .7a11.6 11.6 0 0 0-3.67 22.61c.58.11.79-.25.79-.56v-2.18c-3.22.7-3.9-1.37-3.9-1.37-.53-1.34-1.29-1.69-1.29-1.69-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.77 2.72 1.26 3.38.96.1-.75.4-1.26.73-1.55-2.57-.3-5.28-1.29-5.28-5.74 0-1.27.46-2.3 1.2-3.12-.12-.29-.52-1.48.12-3.08 0 0 .98-.31 3.2 1.19a11.05 11.05 0 0 1 5.8 0c2.22-1.5 3.19-1.19 3.19-1.19.64 1.6.24 2.79.12 3.08.75.82 1.2 1.85 1.2 3.12 0 4.46-2.71 5.44-5.3 5.73.42.36.79 1.06.79 2.15v3.2c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/>
+            </svg>
+            GitHub<span class="sr"> (opens in a new tab)</span>
+          </a>
+          <a href="#project" class="btn primary"><svg class="ico"><use href="#cube"/></svg>View project</a>
+          <a href="#background" class="btn secondary"><svg class="ico"><use href="#personal"/></svg>About me</a>
+        </div>
+      </div>
+      <div class="scene" id="portrait-scene">
+        <div class="aura"></div>
+        <canvas class="cosmos" aria-hidden="true"></canvas>
+        <div class="portrait">
+          <img src="assets/abdul-hayee.webp" alt="Abdul Hayee Kamboh in a dark suit with a gold leaf pin" width="1536" height="1536" fetchpriority="high">
+        </div>
+        <canvas class="foreground" aria-hidden="true"></canvas>
+        <a class="relic little-cup" href="#achievement" aria-label="See our house’s runner-up trophy from the ACM Coder’s Cup 2026">
+          <div class="float"><img src="media/trophy/00.webp" alt="" width="810" height="810"></div>
+        </a>
+        <a class="relic little-cube" href="#project" aria-label="Play with my Rubik’s Cube">
+          <div class="float">
+            <canvas id="mini-cube" aria-hidden="true" width="350" height="350"></canvas>
+          </div>
+        </a>
+      </div>
+      <div class="hero-bottom">
+        <a class="scroll" href="#background"><span class="mouse"></span>Scroll to explore</a>
+        <button class="motion" type="button" aria-label="Pause motion" title="Pause motion"><svg class="ico"><use href="#pause"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDIT EDUCATION | Your university background and new paragraphs -->
+  <section class="panel education" id="background" aria-labelledby="school">
+    <div class="wrap side-by-side">
+      <div class="copy">
+        <p class="eyebrow"><svg class="ico"><use href="#grad"/></svg>Education</p>
+        <h2 id="school">FAST-NUCES <span>Karachi</span></h2>
+        <p>Pursuing a Bachelor of Science in Artificial Intelligence at FAST-NUCES Karachi.</p>
+        <p><strong>Position Holder in Intermediate</strong>, I bring the same commitment to Academic excellence into my University studies, Breaking complex problems into Clear steps.</p>
+        <!-- Yahan naya paragraph add kar sakte hain. -->
+      </div>
+      <div class="study-art reveal">
+        <div class="glow"></div>
+        <div class="technical-ring"></div>
+        <img src="media/degree.webp" width="1341" height="1173" loading="lazy" alt="A graduation cap on two books titled AI UNDERGRADUATE and ARTIFICIAL INTELLIGENCE">
+      </div>
+    </div>
+  </section>
+
+  <!-- EDIT ACHIEVEMENT | Team rankings and overall house result -->
+  <section class="panel award" id="achievement" aria-labelledby="award-title">
+    <div class="wrap side-by-side">
+      <div class="copy">
+        <p class="eyebrow"><svg class="ico"><use href="#trophy"/></svg>Achievement</p>
+        <h2 id="award-title">ACM Coder’s Cup 2026<br><span>Runner-up</span></h2>
+        <p>We are proud to have reached the finals of our first Competitive programming contest held by ACM at FAST-NUCES Karachi! Competing against talented teams challenged us to think Critically, Solve problems efficiently, and Work together under pressure.</p>
+        <dl class="standings" aria-label="ACM Coder’s Cup 2026 results">
+          <div><dt>Team Qualifiers</dt><dd>4th</dd></div>
+          <div><dt>Team Finals</dt><dd>12th</dd></div>
+          <div><dt>House Position</dt><dd>2nd</dd></div>
+        </dl>
+        <!-- Yahan naya paragraph add kar sakte hain. -->
+      </div>
+      <figure class="award-art reveal">
+        <div class="glow"></div>
+        <div class="rings"></div>
+        <div class="podium"></div>
+        <div class="turntable" tabindex="0" role="slider" aria-label="Rotate the house runner-up trophy" aria-valuemin="0" aria-valuemax="355" aria-valuenow="0" aria-valuetext="Front view">
+          <img id="cup-art" loading="lazy" draggable="false" src="media/trophy/00.webp" alt="Gold Coder’s Cup trophy with a number 2 inside a laurel wreath" width="810" height="810">
+          <canvas id="cup-spin" aria-hidden="true" hidden></canvas>
+        </div>
+        <figcaption class="hint"><svg class="ico"><use href="#rotate"/></svg>Drag to rotate</figcaption>
+      </figure>
+      <button class="btn secondary spin-once" type="button">Spin trophy</button>
+    </div>
+  </section>
+
+  <!-- EDIT PROJECT | Rubik’s Cube description and instructions -->
+  <section class="panel project" id="project" aria-labelledby="project-title">
+    <div class="wrap side-by-side puzzle">
+      <div class="copy">
+        <p class="eyebrow"><svg class="ico"><use href="#cube"/></svg>First-semester project</p>
+        <h2 id="project-title">Rubik’s <span>Cube</span></h2>
+        <p>Our first-semester final project of Programming Fundamentals at FAST-NUCES Karachi, I developed a Rubik’s Cube Solver using <strong>C</strong> and the <strong>Raylib</strong> graphics library.</p>
+        <p>We combined algorithmic problem-solving with graphical visualization to create an interactive experience that demonstrates the cube-solving process step by step.</p>
+        <!-- Yahan naya paragraph add kar sakte hain. -->
+      </div>
+      <figure class="cube-art reveal">
+        <div class="glow"></div>
+        <div class="technical-ring"></div>
+        <canvas id="play-cube" tabindex="0" width="850" height="850" aria-label="Interactive Rubik’s Cube" aria-describedby="how-to-play keys"></canvas>
+        <figcaption class="hint" id="how-to-play"><svg class="ico"><use href="#rotate"/></svg>Drag to rotate <b>·</b> Tap a face to turn</figcaption>
+        <span class="sr" id="keys">Use the arrow keys to rotate the view. Press F, B, L, R, U or D to turn a face, and hold Shift to reverse the turn. Home resets the view.</span>
+      </figure>
+      <div class="cube-controls">
+        <div class="commands" aria-label="Cube controls">
+          <button type="button" class="btn primary" data-command="mix">Scramble</button>
+          <button type="button" class="btn secondary" data-command="undo" disabled>Undo</button>
+          <button type="button" class="btn secondary" data-command="solve">Solve</button>
+        </div>
+        <div class="under-controls">
+          <p class="readout" role="status" aria-live="polite" aria-atomic="true"><span data-state>Mixed</span><span data-count>0 moves</span></p>
+          <button type="button" class="how" aria-haspopup="dialog">How it works</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDIT SKILLS | Programming, web development, tools, Office and typesetting -->
+  <section class="panel skills" id="skills" aria-labelledby="skills-title">
+    <div class="wrap skill-layout">
+      <div class="copy">
+        <p class="eyebrow"><svg class="ico" aria-hidden="true"><use href="#skill-stack"/></svg>Skills</p>
+        <h2 id="skills-title">Technical <span>Skills</span></h2>
+      </div>
+      <div class="skill-list">
+        <div class="line-item">
+          <svg class="ico"><use href="#terminal"/></svg>
+          <div>
+            <h3>Programming</h3>
+            <p>C <b>·</b> C++ <b>·</b> Python</p>
+          </div>
+        </div>
+        <div class="line-item">
+          <svg class="ico" aria-hidden="true"><use href="#web"/></svg>
+          <div>
+            <h3>Web Development</h3>
+            <p>HTML <b>·</b> CSS <b>·</b> JavaScript</p>
+          </div>
+        </div>
+        <div class="line-item">
+          <svg class="ico"><use href="#database"/></svg>
+          <div>
+            <h3>Development tools</h3>
+            <p>SQL Developer <b>·</b> Raylib</p>
+          </div>
+        </div>
+        <div class="line-item">
+          <svg class="ico"><use href="#office"/></svg>
+          <div>
+            <h3>Microsoft Office</h3>
+            <p>Word <b>·</b> PowerPoint <b>·</b> Excel <b>·</b> Access</p>
+          </div>
+        </div>
+        <div class="line-item">
+          <svg class="ico"><use href="#book"/></svg>
+          <div>
+            <h3>Type Setting</h3>
+            <p>LaTeX</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDIT CONTACT | Keep the local number and both international links in sync. -->
+  <section class="panel contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap side-by-side">
+      <div class="contact-visual">
+        <p class="contact-invite"><img src="media/chat.webp" width="192" height="192" alt="" loading="lazy">Let’s <span>Talk</span></p>
+        <div class="contact-art" aria-hidden="true">
+          <div class="glow"></div>
+          <div class="technical-ring"></div>
+          <div class="contact-emblem">
+            <img src="media/contact-orbit.webp" width="1774" height="887" loading="lazy" decoding="async" alt="">
+            <img class="contact-mark" src="assets/ah.svg" width="86" height="52" alt="">
+          </div>
+        </div>
+      </div>
+      <div class="copy">
+        <p class="eyebrow"><svg class="ico" aria-hidden="true"><use href="#pin"/></svg>Karachi, Sindh, Pakistan</p>
+        <h2 id="contact-title">Get in <span>Touch</span></h2>
+        <address class="contact-info">
+          <a class="contact-email" href="mailto:abdulhayeekamboh77@gmail.com">
+            <svg class="ico" aria-hidden="true"><use href="#envelope"/></svg>
+            <span>abdulhayeekamboh77@gmail.com</span>
+          </a>
+          <div class="contact-actions">
+            <a class="btn primary" href="https://wa.me/923083691699" target="_blank" rel="noopener noreferrer">
+              <svg class="ico" aria-hidden="true"><use href="#whatsapp"/></svg>
+              WhatsApp<span class="sr"> 0308 3691699 (opens in a new tab)</span>
+            </a>
+            <a class="btn secondary" href="tel:+923083691699">
+              <svg class="ico" aria-hidden="true"><use href="#phone"/></svg>
+              <span class="sr">Call </span>0308 3691699
+            </a>
+          </div>
+        </address>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- EDIT CUBE LESSON | Explanation shown by How it works -->
+<dialog id="lesson" aria-labelledby="lesson-title">
+  <div class="lesson-wrap">
+    <button type="button" aria-label="Close explanation" class="close-lesson"><svg width="21" height="21" class="ico" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    <p class="eyebrow"><svg class="ico"><use href="#cube"/></svg>Inside the cube</p>
+    <h2 id="lesson-title">Follow one corner</h2>
+    <p>Imagine looking straight at one face of the cube. A clockwise turn moves its top left corner to the top right. The center stays put.</p>
+    <div class="face-diagram" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <p class="corner-label" aria-live="polite">Start · Top left</p>
+    <button class="btn primary next-turn" type="button">Turn face 90°</button>
+    <p class="lesson-note">Each 90° face turn counts as one move. Dragging changes the view. Scramble and Solve each show their own count. Undo reverses your last face turn, Scramble or Solve and restores the previous count.</p>
+  </div>
+</dialog>
+
+<!-- EDIT FOOTER | Name and links -->
+<footer>
+  <div class="wrap foot">
+    <a href="#home" class="signature"><img src="assets/ah.svg" alt="" width="43" height="28">Abdul Hayee Kamboh</a>
+    <div class="foot-links">
+      <a href="Abdul-Hayee-Resume.pdf" download="Abdul-Hayee-Kamboh-Resume.pdf">Download Résumé</a>
+      <a href="#home">Back to top</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Icons used above. Leave this block in place when editing the text. -->
+<svg class="sprites" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="pin" viewBox="0 0 24 24">
+    <path d="M20 10c0 5.75-8 12-8 12S4 15.75 4 10a8 8 0 1 1 16 0Z"/>
+    <circle cx="12" cy="10" r="2.7"/>
+  </symbol>
+  <symbol id="envelope" viewBox="0 0 24 24">
+    <rect x="2" y="4.5" width="20" height="15" rx="2.5"/>
+    <path d="m3 6 7.8 6a2 2 0 0 0 2.4 0L21 6"/>
+  </symbol>
+  <symbol id="phone" viewBox="0 0 24 24">
+    <path d="M6.8 2.5H4.5a2 2 0 0 0-2 2c.45 8.9 8.1 16.55 17 17a2 2 0 0 0 2-2v-2.3a2 2 0 0 0-1.4-1.9l-3.2-1a2 2 0 0 0-2 .5l-1.45 1.45a15 15 0 0 1-5.7-5.7L9.2 9.1a2 2 0 0 0 .5-2l-1-3.2a2 2 0 0 0-1.9-1.4Z"/>
+    <path d="M14 3a9 9 0 0 1 7 7m-7-3a5 5 0 0 1 3 3"/>
+  </symbol>
+  <symbol id="whatsapp" viewBox="0 0 24 24">
+    <path d="M3.9 17.1A9.65 9.65 0 1 1 7 20.15L2.25 21.5Z" stroke-width="1.9"/>
+    <path fill="currentColor" stroke="none" d="M8.84 6.65c-.26 0-.65.1-.96.45-.34.37-1.12 1.12-1.12 2.69 0 1.58 1.15 3.07 1.32 3.3.17.22 2.3 3.57 5.67 4.6 2.83.87 3.99-.68 4.18-1.76.08-.44.1-.85-.04-.96-.13-.12-.37-.23-.76-.43l-2.05-.98c-.4-.16-.63-.2-.9.18l-.97 1.19c-.2.24-.4.25-.77.08a8.04 8.04 0 0 1-3.3-2.93c-.2-.34-.03-.49.14-.67l.65-.78c.19-.26.26-.46.13-.8L9.1 7.18c-.11-.31-.2-.53-.26-.53Z"/>
+  </symbol>
+  <symbol id="neural-network" viewBox="0 0 24 24">
+    <path d="M3 4 12 7 21 12 12 17 3 20M3 4 12 17 3 12 12 7 3 20" stroke-width="1.3"/>
+    <g fill="currentColor" stroke="none">
+      <circle cx="3" cy="4" r="2"/><circle cx="3" cy="12" r="2"/><circle cx="3" cy="20" r="2"/>
+      <circle cx="12" cy="7" r="2.25"/><circle cx="12" cy="17" r="2.25"/>
+      <circle cx="21" cy="12" r="2.5"/>
+    </g>
+  </symbol>
+  <symbol id="skill-stack" viewBox="0 0 24 24">
+    <path d="m12 2 10 5-10 5L2 7Z" fill="currentColor" fill-opacity=".16"/>
+    <path d="m2 12 10 5 10-5M2 17l10 5 10-5"/>
+  </symbol>
+  <symbol id="cube" viewBox="0 0 24 24"><path d="m12 2 9.2 5.1v10L12 22.3l-9.2-5.2v-10L12 2Zm0 20.3V12L2.8 7.1M12 12l9.2-4.9M7.4 4.55l9.2 5.05v4.8M7.4 4.55"/></symbol>
+  <symbol id="grad" viewBox="0 0 24 24"><path d="M1 9 12 3.7 23 9l-11 5L1 9Zm4.4 2.1v5.6c4.5 3.1 8.7 3.1 13.1 0v-5.6M22 10v7m0 0-.6 2h1.2L22 17Z"/></symbol>
+  <symbol id="personal" viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="4.3"/><path d="M4.4 21v-1.9c0-2.2 2.5-4.2 5-4.2h5.2c2.5 0 5 2 5 4.2V21"/></symbol>
+  <symbol id="doc" viewBox="0 0 24 24"><path d="M13.5 2.5H6c-1 0-1.6.7-1.6 1.7v15.6c0 1 .6 1.7 1.6 1.7h12c1 0 1.6-.7 1.6-1.7V8.6l-6.1-6.1Zm-.4 0v6.4h6.5M8.4 13h7.2m-7.2 4h5.4"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="3.2" d="M8.3 5v14m7.4-14v14"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.4v15.2L19 12Z"/></symbol>
+  <symbol id="trophy" viewBox="0 0 24 24"><path d="M6.5 3h11v5.2c0 4.2-2.7 6-5.5 6s-5.5-1.8-5.5-6V3ZM6 5.5H2c0 4.1 2 6.1 5.7 6.1M18 5.5h4c0 4.1-2 6.1-5.7 6.1M12 14.2V18m-5 3h10l-1-3H8l-1 3Z"/></symbol>
+  <symbol id="rotate" viewBox="0 0 24 24"><path d="M9.8 6C5.2 6.5 2 8.2 2 10.4s4.3 4.5 10 4.5 10-2 10-4.5c0-1.8-2.6-3.5-6.3-4.1M9.2 12.1 12 15l-2.8 2.8"/></symbol>
+  <symbol id="terminal" viewBox="0 0 24 24"><rect x="2.4" y="3.8" width="19.2" height="16.4" rx="2.4"/><path d="m6.6 9 3 3-3 3M13 15h4.8"/></symbol>
+  <symbol id="web" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.1" ry="9.5"/><path d="M2.5 12h19M4.2 6.6q7.8 2.9 15.6 0M4.2 17.4q7.8-2.9 15.6 0"/></symbol>
+  <symbol id="database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4.1 16 4.1 16 0V5m-16 7c0 4 16 4 16 0"/></symbol>
+  <symbol id="office" viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="7.6" height="7.6" rx="1.5"/><rect x="13.9" y="2.5" width="7.6" height="7.6" rx="1.5"/><rect x="2.5" y="13.9" width="7.6" height="7.6" rx="1.5"/><rect x="13.9" y="13.9" width="7.6" height="7.6" rx="1.5"/></symbol>
+  <symbol id="book" viewBox="0 0 24 24"><path d="M12 5.9Q7 2.7 2 4.1v14Q7 16.7 12 20q5-3.3 10-1.9v-14q-5-1.4-10 1.8zM12 6v14"/></symbol>
+</svg>
+</body>
+</html>

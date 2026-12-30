@@ -1,0 +1,13 @@
+{
+  "name": "ahk-portfolio",
+  "private": true,
+  "description": "Abdul Hayee Kamboh’s interactive student portfolio at FAST-NUCES Karachi",
+  "author": "Abdul Hayee Kamboh",
+  "homepage": "https://abdul-hayee-kamboh-review.wasy-and-zay-6413.chatgpt.site",
+  "repository": "github:AbdulHayee-Kamboh/AHK-PORTFOLIO",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node --test"
+  }
+}
