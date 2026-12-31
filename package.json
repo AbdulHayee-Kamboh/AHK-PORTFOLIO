@@ -1,9 +1,9 @@
 {
   "name": "ahk-portfolio",
   "private": true,
-  "description": "Abdul Hayee Kamboh’s interactive student portfolio at FAST-NUCES Karachi",
+  "description": "Abdul Hayee Kamboh’s portfolio with an interactive WebGL cube and ACM Coder’s Cup trophy",
   "author": "Abdul Hayee Kamboh",
-  "homepage": "https://abdul-hayee-kamboh-review.wasy-and-zay-6413.chatgpt.site",
+  "homepage": "https://abdulhayeekamboh.vercel.app",
   "repository": "github:AbdulHayee-Kamboh/AHK-PORTFOLIO",
   "engines": { "node": ">=20" },
   "scripts": {

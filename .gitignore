@@ -13,3 +13,7 @@ test-results/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Vercel project metadata and generated output
+.vercel/
+dist/

@@ -1,41 +1,41 @@
-<p align="center">
-  <a href="https://abdul-hayee-kamboh-review.wasy-and-zay-6413.chatgpt.site">
-    <img src="assets/ah.svg" alt="AH" width="86" height="52">
-  </a>
-</p>
+# Abdul Hayee Kamboh · 3D Portfolio
 
-# Abdul Hayee Kamboh · AHK Portfolio
+**[Live portfolio](https://abdulhayeekamboh.vercel.app)** · [Try the cube](https://abdulhayeekamboh.vercel.app/#project) · [Spin the trophy](https://abdulhayeekamboh.vercel.app/#achievement) · [Résumé (PDF)](https://abdulhayeekamboh.vercel.app/Abdul-Hayee-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/abdul-hayee-kamboh-091287419/)
 
-**AI Undergraduate & Developer | FAST-NUCES Karachi**
+I’m an AI undergraduate at **FAST-NUCES Karachi**. This portfolio brings two first-semester experiences to the browser. You can turn the Rubik’s Cube I worked on for Programming Fundamentals and explore our results from the ACM Coder’s Cup.
 
-[View my portfolio](https://abdul-hayee-kamboh-review.wasy-and-zay-6413.chatgpt.site) · [Try the cube](https://abdul-hayee-kamboh-review.wasy-and-zay-6413.chatgpt.site/#project) · [Spin the trophy](https://abdul-hayee-kamboh-review.wasy-and-zay-6413.chatgpt.site/#achievement) · [Résumé](Abdul-Hayee-Resume.pdf)
+[![Abdul Hayee Kamboh’s portfolio home page with a 3D cube and a gold trophy](docs/portfolio-preview.jpg)](https://abdulhayeekamboh.vercel.app)
 
-I’m pursuing a Bachelor of Science in Artificial Intelligence at FAST-NUCES Karachi. My portfolio brings two first-semester experiences to life through a puzzle you can solve and a trophy you can rotate.
-
-## Interactive features
+## Inside the portfolio
 
 ### Rubik’s Cube
 
-My Programming Fundamentals project used C and Raylib. For this website, I recreated the cube in JavaScript with WebGL and a Canvas 2D fallback. The browser tracks the position and orientation of all 27 pieces. Solve reverses the turns made since the cube was last solved. Undo restores the previous action and its move count.
+My classmates and I built the original solver in **C with Raylib**. I recreated the puzzle for the web in [JavaScript](js/cube.js), using WebGL to draw it and Canvas 2D as a fallback.
+
+Try **Scramble → Solve → Undo**. The cube returns to the scrambled position, including the previous move count. The demo tracks the position and orientation of all 27 pieces. To solve a scramble, it reverses the recorded turns since the last solved state.
 
 ### ACM Coder’s Cup 2026
 
-We placed 4th in the team qualifiers and 12th in the finals. Our house finished 2nd. The trophy rotates through 72 views, with smaller images for narrow screens and data-saving mode.
+Our team placed **4th in the qualifiers** and **12th in the finals**. Our house finished **2nd overall**. The [trophy viewer](js/main.js) uses 72 views to animate a full turn and loads smaller images on compact screens or when data saving is enabled.
 
-### Controls
+<details>
+<summary><strong>Mouse, touch and keyboard controls</strong></summary>
+
+Press Tab to focus the cube or trophy. The motion control on the home page remembers your preference.
 
 | Action | Mouse or touch | Keyboard |
 | --- | --- | --- |
-| Rotate the cube | Drag the cube | Arrow keys, Home to reset |
-| Turn a face | Click or tap a face | F, B, L, R, U or D |
-| Reverse a turn | Shift + click | Shift + face key |
-| Rotate the trophy | Drag or select Spin trophy | Arrow keys, Home for the front view |
+| Rotate the cube | Drag | Arrow keys |
+| Turn a face | Click or tap the face | F, B, L, R, U or D |
+| Reverse a face turn | Shift + click | Shift + face key |
+| Rotate the trophy | Drag or select **Spin trophy** | Arrow keys |
+| Reset the view | — | Home |
 
-Focus the cube or trophy with Tab before using its keys. The motion button on the home screen remembers your preference.
+</details>
 
 ## Run locally
 
-The website uses plain HTML, CSS and JavaScript. All fonts, images and scripts are included. The local preview and automated tests use Node.js 20 or newer with no external packages.
+Use **Node.js 20 or newer**. The site, preview server and tests run without installing any packages.
 
 ```sh
 git clone https://github.com/AbdulHayee-Kamboh/AHK-PORTFOLIO.git
@@ -43,31 +43,25 @@ cd AHK-PORTFOLIO
 npm start
 ```
 
-Open [localhost on port 8080](http://127.0.0.1:8080) in your browser. Press Ctrl+C to stop the server. You can also open `index.html` with Live Server in VS Code.
+Open [the local preview](http://127.0.0.1:8080). Stop the server with Ctrl+C.
 
-## Run the tests
+## Testing and deployment
 
-```sh
-npm test
-```
+[![Portfolio tests](https://github.com/AbdulHayee-Kamboh/AHK-PORTFOLIO/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/AbdulHayee-Kamboh/AHK-PORTFOLIO/actions/workflows/test.yml)
 
-The tests cover cube rotations and hit detection, move counting, undo and solve, trophy animation, motion preferences, local assets and résumé downloads. Animation tests use a simulated clock so they can run without a browser. See the [browser checklist](tests/README.md) for visual checks on desktop and mobile.
+Run `npm test` to check cube rotations, move history, trophy animation, motion preferences, site assets and résumé downloads. GitHub Actions runs the suite on pushes and pull requests. The [browser checklist](tests/README.md) covers desktop and mobile layouts.
 
-## Edit the site
+On pushes to `main`, Vercel publishes the files listed in [vercel.json](vercel.json) to [abdulhayeekamboh.vercel.app](https://abdulhayeekamboh.vercel.app). The build copies the public site into `dist/` and leaves development tools, tests and documentation out of the deployment.
 
-| File or directory | What it contains |
+## Editing the portfolio
+
+| To change | Start here |
 | --- | --- |
-| [index.html](index.html) | Profile, education, achievements, project description, skills and contact links. Search for `EDIT` to jump between sections. |
-| [style.css](style.css) | Black and gold theme, typography, responsive layouts and transitions |
-| [js/cube.js](js/cube.js) | Cube math, rendering, controls and action history |
-| [js/main.js](js/main.js) | Navigation, portrait artwork, trophy rotation and the cube lesson |
-| [js/motion.js](js/motion.js) | Motion preferences applied before the first paint |
-| [assets](assets/) and [media](media/) | Portrait, monogram, fonts, illustrations, trophy frames and sprite sheets |
-| [Abdul-Hayee-Resume.pdf](Abdul-Hayee-Resume.pdf) | The PDF linked in the header and footer |
-| [scripts](scripts/) and [tests](tests/) | Local preview server and automated checks |
+| Text, skills and links | Search for `EDIT` in [index.html](index.html) |
+| Typography, spacing and mobile layouts | [style.css](style.css) |
+| Cube logic and rendering | [js/cube.js](js/cube.js) |
+| Navigation, portrait, trophy and motion | [js/main.js](js/main.js) and [js/motion.js](js/motion.js) |
+| Artwork and fonts | [assets](assets/) and [media](media/) |
+| Résumé in the header and footer | Replace [Abdul-Hayee-Resume.pdf](Abdul-Hayee-Resume.pdf) using the same filename |
 
-## Static hosting
-
-Serve `index.html`, `style.css`, `Abdul-Hayee-Resume.pdf`, `js/`, `assets/` and `media/` together. Keep the paths and capitalization intact. There is no build step. The live portfolio linked above is hosted separately from this repository.
-
-The bundled Manrope, DM Sans and DM Mono fonts include their SIL Open Font License notices in [assets/fonts.css](assets/fonts.css).
+Manrope, DM Sans and DM Mono are bundled with their SIL Open Font License notices in [assets/fonts.css](assets/fonts.css).
